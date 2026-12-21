@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "notes": "Menu de contexto corrigido (cantos e foco) e bateria Bluetooth por aparelho",
+  "pub_date": "2026-12-21T13:30:26Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTJBUEVYMklza0FaWEZydUVDcS9ReW1nNTNPRjVwb1dvelUrVGdhVlEzQXdva2xRVzVhdHk4MXAyQlhHTVM0Qk1RVHBYVHp2UVNaWjVNV0lBVGZwdVBRMVVoeGR4M3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NzMyCWZpbGU6R01UYXNrYmFyXzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpiTTJMSjVZR2hpOEtaVm8wbjkzcHhuTkR1M20vK2x1UjNCN2M1K1ZqVHc4bndqYkN4RjhZb1RWR3J6YWwwMkM5dElCajlUUXJzOGIxUDB2RjZ2NG9CQT09Cg==",
+      "url": "https://github.com/GMarquesx/gtaskbar-atualizacoes/releases/download/v1.0.1/GMTaskbar_1.0.1_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTJBUEVYMklza0FaWEZydUVDcS9ReW1nNTNPRjVwb1dvelUrVGdhVlEzQXdva2xRVzVhdHk4MXAyQlhHTVM0Qk1RVHBYVHp2UVNaWjVNV0lBVGZwdVBRMVVoeGR4M3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NzMyCWZpbGU6R01UYXNrYmFyXzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpiTTJMSjVZR2hpOEtaVm8wbjkzcHhuTkR1M20vK2x1UjNCN2M1K1ZqVHc4bndqYkN4RjhZb1RWR3J6YWwwMkM5dElCajlUUXJzOGIxUDB2RjZ2NG9CQT09Cg==",
+      "url": "https://github.com/GMarquesx/gtaskbar-atualizacoes/releases/download/v1.0.1/GMTaskbar_1.0.1_x64-setup.exe"
+    }
+  }
+}
