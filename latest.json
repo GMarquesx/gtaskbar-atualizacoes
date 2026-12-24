@@ -1,15 +1,15 @@
 {
-  "version": "1.0.3",
-  "notes": "Status de rede no dock, roda do mouse troca de mídia, bateria e Bluetooth melhorados, Aparência em janela própria, troca de ícones e prévia do gSearch",
-  "pub_date": "2026-12-22T18:53:11Z",
+  "version": "1.1.0",
+  "notes": "gSearch: a busca do dock, com Alt+Espaço. Acha apps, jogos, arquivos e telas de ajustes, faz contas e controla o Spotify. Vem desligada: ligue em Aparência > gSearch.\nBateria com cores novas e a porcentagem embaixo do anel.\nCentro da barra: escolha no Personalizar o que fica no meio.\nUso das IAs: agora também DeepSeek e Codex.\nLoja de ícones com botão Atualizar e ícones novos.",
+  "pub_date": "2026-12-24T04:23:57Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTJBUEVYMklza01jb2VkK290WEdmUW11bWJoR256RUZyYjlvRG1HQjVWL2hLTHRualdQMEJSYlZyYXBnQVFpZk52VUgyL0VjNEgxYUFIQWNiZ1o1akpReVV1OEJmTXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY0ODQyCWZpbGU6R01UYXNrYmFyXzEuMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMwp2bG1haDNnQk1MeGhWa2tJYUJ1TDAzQ3N5NW1QYWpGSERqM0tmZ0RRZlRDSk5sdmllbFVOcFZFVEppYmw0TEszSEgraXZYL3R5cTNydGtqbU5oL0lCQT09Cg==",
-      "url": "https://github.com/GMarquesx/gtaskbar-atualizacoes/releases/download/v1.0.3/GMTaskbar_1.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTJBUEVYMklza0NVV3VKNmRQaW9xSUFrTlRQdHErdEpRQTVSMllyTUo4MW83NU0yNFhpMlpQdnBBNlVNSjRWY3ZsQUxhQUVyNHJMQjg5bm5wNHpQMm1mcTltNXpTNndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg0NDM5CWZpbGU6R01UYXNrYmFyXzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMApRZTBWdlFjOTE5ZXRPTXd3bmlnTmtSOXpNbllCT2pkRTl0YVRKQ1ZVUjhvQnZiQU1TVWwvWm1QUnE2b0hpcjdkdm5UWW41MTJqMGpEQ1BPcGVvTjZEQT09Cg==",
+      "url": "https://github.com/GMarquesx/gtaskbar-atualizacoes/releases/download/v1.1.0/GMTaskbar_1.1.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTJBUEVYMklza01jb2VkK290WEdmUW11bWJoR256RUZyYjlvRG1HQjVWL2hLTHRualdQMEJSYlZyYXBnQVFpZk52VUgyL0VjNEgxYUFIQWNiZ1o1akpReVV1OEJmTXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY0ODQyCWZpbGU6R01UYXNrYmFyXzEuMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMwp2bG1haDNnQk1MeGhWa2tJYUJ1TDAzQ3N5NW1QYWpGSERqM0tmZ0RRZlRDSk5sdmllbFVOcFZFVEppYmw0TEszSEgraXZYL3R5cTNydGtqbU5oL0lCQT09Cg==",
-      "url": "https://github.com/GMarquesx/gtaskbar-atualizacoes/releases/download/v1.0.3/GMTaskbar_1.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTJBUEVYMklza0NVV3VKNmRQaW9xSUFrTlRQdHErdEpRQTVSMllyTUo4MW83NU0yNFhpMlpQdnBBNlVNSjRWY3ZsQUxhQUVyNHJMQjg5bm5wNHpQMm1mcTltNXpTNndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg0NDM5CWZpbGU6R01UYXNrYmFyXzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMApRZTBWdlFjOTE5ZXRPTXd3bmlnTmtSOXpNbllCT2pkRTl0YVRKQ1ZVUjhvQnZiQU1TVWwvWm1QUnE2b0hpcjdkdm5UWW41MTJqMGpEQ1BPcGVvTjZEQT09Cg==",
+      "url": "https://github.com/GMarquesx/gtaskbar-atualizacoes/releases/download/v1.1.0/GMTaskbar_1.1.0_x64-setup.exe"
     }
   }
 }
